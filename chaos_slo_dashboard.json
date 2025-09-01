@@ -1,0 +1,80 @@
+{
+  "id": null,
+  "title": "Chaos Engineering SLO Dashboard",
+  "tags": ["sre", "chaos", "slo"],
+  "timezone": "browser",
+  "schemaVersion": 36,
+  "version": 1,
+  "refresh": "30s",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Availability (%)",
+      "targets": [
+        {
+          "expr": "sum(rate(http_requests_total{app=\"myapp\",status!~\"5..\"}[5m])) / sum(rate(http_requests_total{app=\"myapp\"}[5m])) * 100",
+          "legendFormat": "Availability",
+          "interval": ""
+        }
+      ],
+      "yaxes": [
+        {"format": "percent", "label": "Availability", "min": 0, "max": 100},
+        {"format": "short"}
+      ],
+      "lines": true,
+      "linewidth": 2
+    },
+    {
+      "type": "graph",
+      "title": "Latency (95th Percentile ms)",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket{app=\"myapp\"}[5m])) by (le)) * 1000",
+          "legendFormat": "p95 Latency",
+          "interval": ""
+        }
+      ],
+      "yaxes": [
+        {"format": "ms", "label": "Latency (ms)"},
+        {"format": "short"}
+      ],
+      "lines": true,
+      "linewidth": 2
+    },
+    {
+      "type": "stat",
+      "title": "SLO Status",
+      "targets": [
+        {
+          "expr": "sum(rate(http_requests_total{app=\"myapp\",status!~\"5..\"}[5m])) / sum(rate(http_requests_total{app=\"myapp\"}[5m]))",
+          "legendFormat": "SLO Met"
+        }
+      ],
+      "thresholds": "0.999,1",
+      "options": {
+        "reduceOptions": {"values": false, "calcs": ["last"]},
+        "orientation": "horizontal",
+        "textMode": "value"
+      }
+    },
+    {
+      "type": "annotations",
+      "title": "Chaos Experiments (Airflow DAGs)",
+      "datasource": "Prometheus",
+      "enable": true,
+      "iconColor": "rgba(255, 96, 96, 1)",
+      "query": "airflow_dag_run_info{dag_id=\"chaos_kube_with_prom_slo\"}"
+    }
+  ],
+  "templating": {
+    "list": [
+      {
+        "name": "app",
+        "type": "query",
+        "datasource": "Prometheus",
+        "query": "label_values(http_requests_total, app)",
+        "refresh": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[2025-09-01T17:49:30.541+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-09-01T17:49:30.569+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_pipeline.extract scheduled__2025-08-31T00:00:00+00:00 [queued]>
+[2025-09-01T17:49:30.575+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_pipeline.extract scheduled__2025-08-31T00:00:00+00:00 [queued]>
+[2025-09-01T17:49:30.576+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 1
+[2025-09-01T17:49:30.587+0000] {taskinstance.py:2327} INFO - Executing <Task(_PythonDecoratedOperator): extract> on 2025-08-31 00:00:00+00:00
+[2025-09-01T17:49:30.594+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=71) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-09-01T17:49:30.596+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'etl_pipeline', 'extract', 'scheduled__2025-08-31T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/etl_pipeline.py', '--cfg-path', '/tmp/tmppqzfvnma']
+[2025-09-01T17:49:30.599+0000] {standard_task_runner.py:63} INFO - Started process 73 to run task
+[2025-09-01T17:49:30.600+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask extract
+[2025-09-01T17:49:30.653+0000] {task_command.py:426} INFO - Running <TaskInstance: etl_pipeline.extract scheduled__2025-08-31T00:00:00+00:00 [running]> on host 62ee0f60ed64
+[2025-09-01T17:49:30.713+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='etl_pipeline' AIRFLOW_CTX_TASK_ID='extract' AIRFLOW_CTX_EXECUTION_DATE='2025-08-31T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-08-31T00:00:00+00:00'
+[2025-09-01T17:49:30.717+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-09-01T17:49:31.592+0000] {python.py:237} INFO - Done. Returned value was: [{'userId': 1, 'id': 1, 'title': 'sunt aut facere repellat provident occaecati excepturi optio reprehenderit', 'body': 'quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto'}, {'userId': 1, 'id': 2, 'title': 'qui est esse', 'body': 'est rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla'}, {'userId': 1, 'id': 3, 'title': 'ea molestias quasi exercitationem repellat qui ipsa sit aut', 'body': 'et iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut'}, {'userId': 1, 'id': 4, 'title': 'eum et est occaecati', 'body': 'ullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\nquis sunt voluptatem rerum illo velit'}, {'userId': 1, 'id': 5, 'title': 'nesciunt quas odio', 'body': 'repudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetur dolor neque'}]
+[2025-09-01T17:49:31.593+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-09-01T17:49:31.609+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=etl_pipeline, task_id=extract, execution_date=20250831T000000, start_date=20250901T174930, end_date=20250901T174931
+[2025-09-01T17:49:31.659+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-09-01T17:49:31.683+0000] {taskinstance.py:3482} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-01T17:49:31.686+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

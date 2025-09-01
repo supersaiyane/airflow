@@ -1,0 +1,18 @@
+apiVersion: 1
+
+notifiers:
+  - name: "Slack Notifications"
+    type: "slack"
+    uid: "slack-contact"
+    org_id: 1
+    is_default: true
+    settings:
+      url: "https://hooks.slack.com/services/YOUR/TOKEN/HERE"
+      recipient: "#sre-alerts"
+      uploadImage: true
+    secureSettings: {}
+    templates:
+      - "Alert: {{ .Annotations.summary }}"
+      - "Triggered by DAG: chaos_kube_with_prom_slo"
+      - "Chaos Action: {{ .Annotations.chaos_action }}"
+      - "Time: {{ .StartsAt }}"

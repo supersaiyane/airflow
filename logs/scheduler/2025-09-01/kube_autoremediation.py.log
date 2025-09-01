@@ -1,0 +1,158 @@
+[2025-09-01T18:04:22.683+0000] {processor.py:161} INFO - Started process (PID=2204) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:04:22.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:04:22.686+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:22.686+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:04:22.756+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:04:22.833+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:22.833+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:kube_autoremediation
+[2025-09-01T18:04:22.847+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:22.847+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:kube_autoremediation
+[2025-09-01T18:04:22.856+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:22.855+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:kube_autoremediation
+[2025-09-01T18:04:22.857+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:22.857+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:04:22.869+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:22.868+0000] {dag.py:3118} INFO - Creating ORM DAG for kube_autoremediation
+[2025-09-01T18:04:22.877+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:22.877+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:04:22.897+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.219 seconds
+[2025-09-01T18:04:53.351+0000] {processor.py:161} INFO - Started process (PID=2264) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:04:53.352+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:04:53.354+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:53.354+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:04:53.389+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:04:53.405+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:53.405+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:04:53.422+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:04:53.422+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:04:53.443+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.098 seconds
+[2025-09-01T18:05:23.635+0000] {processor.py:161} INFO - Started process (PID=2324) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:05:23.636+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:05:23.638+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:05:23.638+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:05:23.667+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:05:23.682+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:05:23.681+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:05:23.697+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:05:23.697+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:05:23.716+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.085 seconds
+[2025-09-01T18:05:54.441+0000] {processor.py:161} INFO - Started process (PID=2384) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:05:54.443+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:05:54.444+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:05:54.444+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:05:54.506+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:05:54.523+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:05:54.523+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:05:54.541+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:05:54.541+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:05:54.560+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.124 seconds
+[2025-09-01T18:06:25.085+0000] {processor.py:161} INFO - Started process (PID=2444) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:06:25.087+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:06:25.089+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:06:25.088+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:06:25.128+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:06:25.146+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:06:25.146+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:06:25.163+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:06:25.163+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:06:25.181+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.100 seconds
+[2025-09-01T18:06:55.476+0000] {processor.py:161} INFO - Started process (PID=2504) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:06:55.504+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:06:55.509+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:06:55.508+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:06:55.556+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:06:55.570+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:06:55.570+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:06:55.585+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:06:55.585+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:06:55.603+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.134 seconds
+[2025-09-01T18:07:26.104+0000] {processor.py:161} INFO - Started process (PID=2564) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:07:26.105+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:07:26.107+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:07:26.107+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:07:26.138+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:07:26.153+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:07:26.153+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:07:26.170+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:07:26.170+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:07:26.188+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.089 seconds
+[2025-09-01T18:07:56.642+0000] {processor.py:161} INFO - Started process (PID=2624) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:07:56.643+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:07:56.646+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:07:56.645+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:07:56.696+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:07:56.713+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:07:56.713+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:07:56.731+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:07:56.731+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:07:56.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.116 seconds
+[2025-09-01T18:08:27.502+0000] {processor.py:161} INFO - Started process (PID=2684) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:08:27.503+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:08:27.505+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:08:27.505+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:08:27.558+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:08:27.583+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:08:27.582+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:08:27.603+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:08:27.603+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:08:27.622+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.125 seconds
+[2025-09-01T18:08:58.089+0000] {processor.py:161} INFO - Started process (PID=2744) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:08:58.091+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:08:58.093+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:08:58.093+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:08:58.138+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:08:58.158+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:08:58.158+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:08:58.176+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:08:58.175+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:08:58.193+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.109 seconds
+[2025-09-01T18:09:28.970+0000] {processor.py:161} INFO - Started process (PID=2804) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:09:28.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:09:28.978+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:09:28.977+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:09:29.025+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:09:29.044+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:09:29.044+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:09:29.063+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:09:29.063+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:09:29.089+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.123 seconds
+[2025-09-01T18:09:59.311+0000] {processor.py:161} INFO - Started process (PID=2864) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:09:59.314+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:09:59.317+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:09:59.317+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:09:59.353+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:09:59.370+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:09:59.369+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:09:59.385+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:09:59.385+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:09:59.401+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.095 seconds
+[2025-09-01T18:10:29.741+0000] {processor.py:161} INFO - Started process (PID=2924) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:10:29.744+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:10:29.746+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:10:29.745+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:10:29.796+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:10:29.809+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:10:29.809+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:10:29.826+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:10:29.826+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:10:29.855+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.120 seconds
+[2025-09-01T18:11:00.079+0000] {processor.py:161} INFO - Started process (PID=2984) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:11:00.080+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:11:00.083+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:11:00.082+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:11:00.122+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:11:00.147+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:11:00.147+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:11:00.165+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:11:00.165+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:11:00.187+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.112 seconds
+[2025-09-01T18:11:30.403+0000] {processor.py:161} INFO - Started process (PID=3044) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:11:30.406+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:11:30.409+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:11:30.409+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:11:30.450+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:11:30.466+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:11:30.465+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:11:30.483+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:11:30.483+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:11:30.512+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.114 seconds
+[2025-09-01T18:12:00.773+0000] {processor.py:161} INFO - Started process (PID=3104) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:12:00.774+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:12:00.778+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:12:00.777+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:12:00.814+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:12:00.829+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:12:00.829+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:12:00.844+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:12:00.844+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:12:00.863+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.103 seconds
+[2025-09-01T18:12:31.398+0000] {processor.py:161} INFO - Started process (PID=3164) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:12:31.400+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:12:31.403+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:12:31.403+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:12:31.439+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:12:31.453+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:12:31.453+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:12:31.469+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:12:31.468+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:12:31.486+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.094 seconds
+[2025-09-01T18:13:01.872+0000] {processor.py:161} INFO - Started process (PID=3224) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:13:01.874+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:13:01.877+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:13:01.877+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:13:01.922+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:13:01.940+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:13:01.939+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:13:01.957+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:13:01.957+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:13:01.973+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.109 seconds
+[2025-09-01T18:13:32.293+0000] {processor.py:161} INFO - Started process (PID=3284) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:13:32.295+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:13:32.298+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:13:32.297+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:13:32.330+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:13:32.347+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:13:32.347+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:13:32.366+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:13:32.366+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:13:32.384+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.097 seconds
+[2025-09-01T18:14:03.244+0000] {processor.py:161} INFO - Started process (PID=3344) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:14:03.247+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:14:03.251+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:14:03.250+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:14:03.295+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:14:03.312+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:14:03.312+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:14:03.332+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:14:03.332+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:14:03.354+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.115 seconds
+[2025-09-01T18:14:36.049+0000] {processor.py:161} INFO - Started process (PID=3404) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:14:36.060+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:14:36.071+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:14:36.070+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:14:36.513+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:14:36.549+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:14:36.549+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:14:36.595+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:14:36.594+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:14:36.655+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.615 seconds
+[2025-09-01T18:15:12.197+0000] {processor.py:161} INFO - Started process (PID=3464) to work on /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:15:12.218+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kube_autoremediation.py for tasks to queue
+[2025-09-01T18:15:12.232+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:12.231+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:15:12.913+0000] {processor.py:840} INFO - DAG(s) 'kube_autoremediation' retrieved from /opt/airflow/dags/kube_autoremediation.py
+[2025-09-01T18:15:12.947+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:12.946+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:15:12.988+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:12.988+0000] {dag.py:3954} INFO - Setting next_dagrun for kube_autoremediation to 2025-09-01 17:30:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:15:13.045+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kube_autoremediation.py took 0.855 seconds

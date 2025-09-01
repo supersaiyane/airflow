@@ -1,0 +1,107 @@
+apiVersion: 1
+
+groups:
+  - name: "SLO Alerts"
+    interval: 30s   # check every 30s
+    rules:
+      - uid: "slo_availability"
+        title: "SLO Violation - Availability below 99.9%"
+        condition: "C"
+        data:
+          - refId: "A"
+            datasourceUid: "prometheus"
+            model:
+              expr: |
+                sum(rate(http_requests_total{app="myapp",status!~"5.."}[5m]))
+                /
+                sum(rate(http_requests_total{app="myapp"}[5m])) * 100
+              interval: ""
+              format: "time_series"
+              step: 30
+          - refId: "C"
+            datasourceUid: "__expr__"
+            model:
+              type: "threshold"
+              conditions:
+                - evaluator:
+                    params: [99.9]
+                    type: "lt"
+                  operator:
+                    type: "and"
+                  reducer:
+                    type: "last"
+                  type: "query"
+              datasource:
+                type: "__expr__"
+                uid: "__expr__"
+        annotations:
+          summary: "Availability dropped below 99.9%"
+
+      - uid: "slo_latency"
+        title: "SLO Violation - Latency above 300ms"
+        condition: "C"
+        data:
+          - refId: "A"
+            datasourceUid: "prometheus"
+            model:
+              expr: |
+                histogram_quantile(0.95,
+                  sum(rate(http_request_duration_seconds_bucket{app="myapp"}[5m])) by (le)
+                ) * 1000
+              interval: ""
+              format: "time_series"
+              step: 30
+          - refId: "C"
+            datasourceUid: "__expr__"
+            model:
+              type: "threshold"
+              conditions:
+                - evaluator:
+                    params: [300]
+                    type: "gt"
+                  operator:
+                    type: "and"
+                  reducer:
+                    type: "last"
+                  type: "query"
+              datasource:
+                type: "__expr__"
+                uid: "__expr__"
+        annotations:
+          summary: "Latency p95 exceeded 300ms"
+
+      - uid: "slo_availability"
+        title: "SLO Violation - Availability below 99.9%"
+        condition: "C"
+        data:
+          - refId: "A"
+            datasourceUid: "prometheus"
+            model:
+              expr: |
+                sum(rate(http_requests_total{app="myapp",status!~"5.."}[5m]))
+                /
+                sum(rate(http_requests_total{app="myapp"}[5m])) * 100
+              format: "time_series"
+          - refId: "B"
+            datasourceUid: "prometheus"
+            model:
+              expr: |
+                last_over_time(airflow_task_status{dag_id="chaos_kube_with_prom_slo"}[5m])
+              format: "time_series"
+          - refId: "C"
+            datasourceUid: "__expr__"
+            model:
+              type: "threshold"
+              conditions:
+                - evaluator:
+                    params: [99.9]
+                    type: "lt"
+                  operator:
+                    type: "and"
+                  reducer:
+                    type: "last"
+                  type: "query"
+        annotations:
+          summary: "Availability dropped below 99.9%"
+          chaos_action: "{{ index .Values.B 0 | printf \"%v\" }}"
+
