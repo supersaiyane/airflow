@@ -706,3 +706,17 @@
 [2025-09-01T18:17:42.940+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:42.939+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2025-09-01T18:17:42.980+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:42.979+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 16:00:00+00:00
 [2025-09-01T18:17:43.016+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.133 seconds
+[2025-09-01T18:18:14.816+0000] {processor.py:161} INFO - Started process (PID=3807) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2025-09-01T18:18:14.830+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-09-01T18:18:14.850+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:14.850+0000] {dagbag.py:540} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2025-09-01T18:18:14.866+0000] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2025-09-01T18:18:14.907+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:14.906+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:18:14.953+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:14.953+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 16:00:00+00:00
+[2025-09-01T18:18:14.993+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.186 seconds
+[2025-09-01T18:18:48.308+0000] {processor.py:161} INFO - Started process (PID=3867) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2025-09-01T18:18:48.324+0000] {processor.py:830} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py for tasks to queue
+[2025-09-01T18:18:48.337+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:48.336+0000] {dagbag.py:540} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2025-09-01T18:18:48.354+0000] {processor.py:840} INFO - DAG(s) 'latest_only' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py
+[2025-09-01T18:18:48.393+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:48.393+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:18:48.446+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:48.445+0000] {dag.py:3954} INFO - Setting next_dagrun for latest_only to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 16:00:00+00:00
+[2025-09-01T18:18:48.488+0000] {processor.py:183} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_latest_only.py took 0.191 seconds

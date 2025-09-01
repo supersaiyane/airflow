@@ -191,3 +191,17 @@
 [2025-09-01T18:17:53.075+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:53.075+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2025-09-01T18:17:53.120+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:53.120+0000] {dag.py:3954} INFO - Setting next_dagrun for chaos_kube to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 18:00:00+00:00
 [2025-09-01T18:17:53.171+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/chaos_kube.py took 0.474 seconds
+[2025-09-01T18:18:24.840+0000] {processor.py:161} INFO - Started process (PID=3822) to work on /opt/airflow/dags/chaos_kube.py
+[2025-09-01T18:18:24.848+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/chaos_kube.py for tasks to queue
+[2025-09-01T18:18:24.882+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:24.881+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/chaos_kube.py
+[2025-09-01T18:18:25.491+0000] {processor.py:840} INFO - DAG(s) 'chaos_kube' retrieved from /opt/airflow/dags/chaos_kube.py
+[2025-09-01T18:18:25.552+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:25.552+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:18:25.604+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:25.604+0000] {dag.py:3954} INFO - Setting next_dagrun for chaos_kube to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:18:25.680+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/chaos_kube.py took 0.849 seconds
+[2025-09-01T18:18:56.658+0000] {processor.py:161} INFO - Started process (PID=3882) to work on /opt/airflow/dags/chaos_kube.py
+[2025-09-01T18:18:56.668+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/chaos_kube.py for tasks to queue
+[2025-09-01T18:18:56.681+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:56.680+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/chaos_kube.py
+[2025-09-01T18:18:57.019+0000] {processor.py:840} INFO - DAG(s) 'chaos_kube' retrieved from /opt/airflow/dags/chaos_kube.py
+[2025-09-01T18:18:57.054+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:57.054+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:18:57.092+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:57.092+0000] {dag.py:3954} INFO - Setting next_dagrun for chaos_kube to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:18:57.143+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/chaos_kube.py took 0.495 seconds

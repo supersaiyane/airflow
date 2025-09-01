@@ -1,0 +1,20 @@
+# Ignore Airflow runtime logs
+logs/
+
+# Ignore SQLite DBs
+*.db
+
+# Ignore local configs & secrets
+.env
+*.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+.DS_Store
