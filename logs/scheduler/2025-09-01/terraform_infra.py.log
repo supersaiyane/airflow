@@ -156,3 +156,38 @@
 [2025-09-01T18:15:13.673+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:13.672+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2025-09-01T18:15:13.732+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:13.732+0000] {dag.py:3954} INFO - Setting next_dagrun for terraform_infra to 2025-08-31 00:00:00+00:00, run_after=2025-09-01 00:00:00+00:00
 [2025-09-01T18:15:13.802+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/terraform_infra.py took 0.825 seconds
+[2025-09-01T18:15:44.931+0000] {processor.py:161} INFO - Started process (PID=3525) to work on /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:15:44.943+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/terraform_infra.py for tasks to queue
+[2025-09-01T18:15:44.953+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:44.953+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:15:45.345+0000] {processor.py:840} INFO - DAG(s) 'terraform_infra' retrieved from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:15:45.371+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:45.370+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:15:45.398+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:45.398+0000] {dag.py:3954} INFO - Setting next_dagrun for terraform_infra to 2025-08-31 00:00:00+00:00, run_after=2025-09-01 00:00:00+00:00
+[2025-09-01T18:15:45.430+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/terraform_infra.py took 0.503 seconds
+[2025-09-01T18:16:19.573+0000] {processor.py:161} INFO - Started process (PID=3585) to work on /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:16:19.593+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/terraform_infra.py for tasks to queue
+[2025-09-01T18:16:19.619+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:19.618+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:16:20.437+0000] {processor.py:840} INFO - DAG(s) 'terraform_infra' retrieved from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:16:20.471+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:20.471+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:16:20.506+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:20.506+0000] {dag.py:3954} INFO - Setting next_dagrun for terraform_infra to 2025-08-31 00:00:00+00:00, run_after=2025-09-01 00:00:00+00:00
+[2025-09-01T18:16:20.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/terraform_infra.py took 1.032 seconds
+[2025-09-01T18:16:52.737+0000] {processor.py:161} INFO - Started process (PID=3645) to work on /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:16:52.761+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/terraform_infra.py for tasks to queue
+[2025-09-01T18:16:52.783+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:52.782+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:16:53.574+0000] {processor.py:840} INFO - DAG(s) 'terraform_infra' retrieved from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:16:53.623+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:53.622+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:16:53.668+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:53.668+0000] {dag.py:3954} INFO - Setting next_dagrun for terraform_infra to 2025-08-31 00:00:00+00:00, run_after=2025-09-01 00:00:00+00:00
+[2025-09-01T18:16:53.756+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/terraform_infra.py took 1.028 seconds
+[2025-09-01T18:17:24.029+0000] {processor.py:161} INFO - Started process (PID=3705) to work on /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:17:24.032+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/terraform_infra.py for tasks to queue
+[2025-09-01T18:17:24.037+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:24.037+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:17:24.104+0000] {processor.py:840} INFO - DAG(s) 'terraform_infra' retrieved from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:17:24.128+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:24.128+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:17:24.154+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:24.154+0000] {dag.py:3954} INFO - Setting next_dagrun for terraform_infra to 2025-08-31 00:00:00+00:00, run_after=2025-09-01 00:00:00+00:00
+[2025-09-01T18:17:24.179+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/terraform_infra.py took 0.154 seconds
+[2025-09-01T18:17:54.935+0000] {processor.py:161} INFO - Started process (PID=3765) to work on /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:17:54.949+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/terraform_infra.py for tasks to queue
+[2025-09-01T18:17:54.969+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:54.968+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:17:55.317+0000] {processor.py:840} INFO - DAG(s) 'terraform_infra' retrieved from /opt/airflow/dags/terraform_infra.py
+[2025-09-01T18:17:55.365+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:55.364+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:17:55.411+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:55.411+0000] {dag.py:3954} INFO - Setting next_dagrun for terraform_infra to 2025-08-31 00:00:00+00:00, run_after=2025-09-01 00:00:00+00:00
+[2025-09-01T18:17:55.455+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/terraform_infra.py took 0.531 seconds

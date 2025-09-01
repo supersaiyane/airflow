@@ -614,3 +614,38 @@
 [2025-09-01T18:15:22.687+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:22.686+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2025-09-01T18:15:22.726+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:22.726+0000] {dag.py:3954} INFO - Setting next_dagrun for hello_airflow to 2025-09-01 00:00:00+00:00, run_after=2025-09-02 00:00:00+00:00
 [2025-09-01T18:15:22.803+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hello_airflow.py took 0.733 seconds
+[2025-09-01T18:15:54.494+0000] {processor.py:161} INFO - Started process (PID=3530) to work on /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:15:54.515+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hello_airflow.py for tasks to queue
+[2025-09-01T18:15:54.541+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:54.541+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:15:55.453+0000] {processor.py:840} INFO - DAG(s) 'hello_airflow' retrieved from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:15:55.477+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:55.477+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:15:55.506+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:55.506+0000] {dag.py:3954} INFO - Setting next_dagrun for hello_airflow to 2025-09-01 00:00:00+00:00, run_after=2025-09-02 00:00:00+00:00
+[2025-09-01T18:15:55.572+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hello_airflow.py took 1.082 seconds
+[2025-09-01T18:16:27.228+0000] {processor.py:161} INFO - Started process (PID=3591) to work on /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:16:27.243+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hello_airflow.py for tasks to queue
+[2025-09-01T18:16:27.271+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:27.270+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:16:28.201+0000] {processor.py:840} INFO - DAG(s) 'hello_airflow' retrieved from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:16:28.238+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:28.238+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:16:28.271+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:28.270+0000] {dag.py:3954} INFO - Setting next_dagrun for hello_airflow to 2025-09-01 00:00:00+00:00, run_after=2025-09-02 00:00:00+00:00
+[2025-09-01T18:16:28.355+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hello_airflow.py took 1.133 seconds
+[2025-09-01T18:16:59.455+0000] {processor.py:161} INFO - Started process (PID=3652) to work on /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:16:59.467+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hello_airflow.py for tasks to queue
+[2025-09-01T18:16:59.482+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:59.481+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:16:59.929+0000] {processor.py:840} INFO - DAG(s) 'hello_airflow' retrieved from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:16:59.969+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:16:59.968+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:17:00.021+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:00.021+0000] {dag.py:3954} INFO - Setting next_dagrun for hello_airflow to 2025-09-01 00:00:00+00:00, run_after=2025-09-02 00:00:00+00:00
+[2025-09-01T18:17:00.100+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hello_airflow.py took 0.656 seconds
+[2025-09-01T18:17:30.313+0000] {processor.py:161} INFO - Started process (PID=3712) to work on /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:17:30.315+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hello_airflow.py for tasks to queue
+[2025-09-01T18:17:30.319+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:30.318+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:17:30.442+0000] {processor.py:840} INFO - DAG(s) 'hello_airflow' retrieved from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:17:30.467+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:30.467+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:17:30.495+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:17:30.495+0000] {dag.py:3954} INFO - Setting next_dagrun for hello_airflow to 2025-09-01 00:00:00+00:00, run_after=2025-09-02 00:00:00+00:00
+[2025-09-01T18:17:30.535+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hello_airflow.py took 0.232 seconds
+[2025-09-01T18:18:01.170+0000] {processor.py:161} INFO - Started process (PID=3772) to work on /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:18:01.178+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/hello_airflow.py for tasks to queue
+[2025-09-01T18:18:01.189+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:01.188+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:18:01.586+0000] {processor.py:840} INFO - DAG(s) 'hello_airflow' retrieved from /opt/airflow/dags/hello_airflow.py
+[2025-09-01T18:18:01.621+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:01.621+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:18:01.652+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:18:01.651+0000] {dag.py:3954} INFO - Setting next_dagrun for hello_airflow to 2025-09-01 00:00:00+00:00, run_after=2025-09-02 00:00:00+00:00
+[2025-09-01T18:18:01.689+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/hello_airflow.py took 0.526 seconds
