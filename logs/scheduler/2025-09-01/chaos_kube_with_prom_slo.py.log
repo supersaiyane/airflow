@@ -156,3 +156,10 @@
 [2025-09-01T18:15:06.993+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:06.993+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2025-09-01T18:15:07.027+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:07.026+0000] {dag.py:3954} INFO - Setting next_dagrun for chaos_kube_with_prom_slo to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 18:00:00+00:00
 [2025-09-01T18:15:07.088+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/chaos_kube_with_prom_slo.py took 0.874 seconds
+[2025-09-01T18:15:37.977+0000] {processor.py:161} INFO - Started process (PID=3513) to work on /opt/airflow/dags/chaos_kube_with_prom_slo.py
+[2025-09-01T18:15:37.987+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/chaos_kube_with_prom_slo.py for tasks to queue
+[2025-09-01T18:15:37.998+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:37.997+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/chaos_kube_with_prom_slo.py
+[2025-09-01T18:15:38.442+0000] {processor.py:840} INFO - DAG(s) 'chaos_kube_with_prom_slo' retrieved from /opt/airflow/dags/chaos_kube_with_prom_slo.py
+[2025-09-01T18:15:38.478+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:38.478+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-01T18:15:38.509+0000] {logging_mixin.py:188} INFO - [2025-09-01T18:15:38.509+0000] {dag.py:3954} INFO - Setting next_dagrun for chaos_kube_with_prom_slo to 2025-09-01 12:00:00+00:00, run_after=2025-09-01 18:00:00+00:00
+[2025-09-01T18:15:38.586+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/chaos_kube_with_prom_slo.py took 0.614 seconds
