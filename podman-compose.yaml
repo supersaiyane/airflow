@@ -69,7 +69,7 @@ services:
     restart: always
 
   airflow-exporter:
-    image: prometheuscommunity/airflow-exporter:0.20.1
+    image: ghcr.io/prometheus-community/airflow-exporter:latest
     ports:
       - "9112:9112"
     environment:
@@ -102,3 +102,4 @@ services:
 
 volumes:
   postgres-db-volume:
+  grafana-data:
